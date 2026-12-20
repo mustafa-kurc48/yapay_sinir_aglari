@@ -1,0 +1,7 @@
+Model,Split,Accuracy,Precision,Recall,F1,ROC_AUC,PR_AUC,Train_Val_Sec
+ANN_Exp1_128_64,Validation,0.9994,0.9577,0.6869,0.8,0.9531,0.8259,35.6
+RandomForest,Validation,0.9994,0.9467,0.7172,0.8161,0.9373,0.8128,137.4
+ANN_Exp2_256_128_64,Validation,0.9993,0.8831,0.6869,0.7727,0.941,0.7908,155.17
+KNN,Validation,0.9993,0.9028,0.6566,0.7602,0.8938,0.7209,148.96
+LogisticRegression,Validation,0.9749,0.0596,0.9091,0.1119,0.9746,0.6765,4.17
+HistGradientBoosting,Validation,0.9985,0.5648,0.6162,0.5894,0.8138,0.5629,2.33
